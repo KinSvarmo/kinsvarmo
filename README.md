@@ -11,31 +11,11 @@ The project combines four execution layers around one job ID:
 
 This structure is generic. The current application shows scientific and classroom-style workflows, but the same pattern can represent lab intake, internal review, legal document analysis, compliance checks, benchmark submissions, or any workflow where a dataset should be processed by a specific agent under a visible execution path.
 
-## Entry Points
+## Try KinSvarmo
 
-Landing page:
+[Browse the agent catalog](https://kinsvarmo-app.vercel.app/agents) · [Open the application](https://kinsvarmo-app.vercel.app/) · [Trace a sample job](https://ricardo-lopez-engineering.vercel.app/#kinsvarmo)
 
-```text
-https://kinsvarmoui.vercel.app/
-```
-
-Application:
-
-```text
-https://kinsvarmo-app.vercel.app
-```
-
-Documentation:
-
-```text
-https://kinsvarmo-docs.vercel.app/guide/getting-started.html
-```
-
-API:
-
-```text
-https://kingsvarmoapi-production.up.railway.app
-```
+You can browse the catalog without signing in. Choose a category to inspect an agent’s accepted inputs. The standalone example follows a job through planning, analysis, review and reporting without uploading data. Running a live job requires a connected wallet, authorization and available backend services.
 
 ## Product Modes
 
@@ -143,11 +123,7 @@ sequenceDiagram
 
 
 
-The job page displays this message history. The topology endpoint displays the connected AXL peers:
-
-```text
-https://kingsvarmoapi-production.up.railway.app/api/axl/topology
-```
+The job page displays this message history. With a running backend, the `/api/axl/topology` endpoint lists connected AXL peers.
 
 ### KeeperHub
 
