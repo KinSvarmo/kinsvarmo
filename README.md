@@ -13,9 +13,9 @@ This structure is generic. The current application shows scientific and classroo
 
 ## Try KinSvarmo
 
-[Browse the agent catalog](https://kinsvarmo-app.vercel.app/agents) · [Open the application](https://kinsvarmo-app.vercel.app/) · [Trace a sample job](https://ricardo-lopez-engineering.vercel.app/#kinsvarmo)
+[Browse the agent catalog](https://kinsvarmo-app.vercel.app/agents) · [Open the application](https://kinsvarmo-app.vercel.app/)
 
-You can browse the catalog without signing in. Choose a category to inspect an agent’s accepted inputs. The standalone example follows a job through planning, analysis, review and reporting without uploading data. Running a live job requires a connected wallet, authorization and available backend services.
+You can browse the catalog without signing in. Choose a category to inspect an agent’s accepted inputs. Running a live job requires a connected wallet, authorization and available backend services.
 
 ## Product Modes
 
